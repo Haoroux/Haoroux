@@ -1,42 +1,24 @@
 # 🔎About me🔎
 
 🇧🇪 Hey my name is Haoroux!!! 🇧🇷
-- ⚙️ I work on a lot of different projects, take a look if you want.
-- 🤙 How to reach me: Haoroux on Discord
-- 🖥 I code on:  
-[![Platform](https://skillicons.dev/icons?i=linux,mint,windows,raspberrypi)](https://skillicons.dev)  
+- Studying Engineering at UCLouvain
+- 🖥 Coding on  
+[![Platform](https://skillicons.dev/icons?i=mint,windows,raspberrypi)](https://skillicons.dev)  
+## ⭐ Favorites Projects  
+- **[Ascii Convertor](https://github.com/Haoroux/AsciiConvertor)**: Takes an image/your cam and convert it in Ascii art🎨. `Python`
+## ⚙️ **Currently working on**  
+- Cleaning my previous codes  
+- New cool project (Ai, Physics Simulation and evolutionary algorithm)  
 
+## 🛠️ Tech  
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Haoroux&langs_count=4&theme=tokyonight)](https://github-stats-extended.vercel.app/api/top-langs?username=Haoroux&langs_count=4&theme=tokyonight)
 
-## 😎 I can code in these different languages:  
+**Also used**   
+[![My Skills](https://skillicons.dev/icons?i=discord,python,bots,js,html,css,cs,cpp,arduino,raspberrypi,unity,p5js)](https://skillicons.dev)    
 
-[![My Skills](https://skillicons.dev/icons?i=vscode,discord,python,bots,js,html,css,cs,cpp,arduino,raspberrypi,unity,ps,p5js)](https://skillicons.dev)    
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=haoroux&layout=compact&theme=one_dark_pro)](https://github.com/anuraghazra/github-readme-stats)  
-
-### 📚 **Currently learning**
-
-[![Learning Skills](https://skillicons.dev/icons?i=blender,lua,godot)](https://skillicons.dev)
-
-## 🔗**Important links**🔗:  
-My programmer friends:  
--🐈[Energ1boy](https://github.com/Energ1boy)🐈  
--🤖[tictaclab](https://github.com/tictaclab-org)🤖  
-Steam:[My steam](https://steamcommunity.com/id/Haoroux/)  
-
-## 🎯 My objectives before the end of the year: 
--Make some good projects  
--Keep learning  
--Upgrade my skills  
-
-### 💡 Tasks panel:
--✅[Generative art ](https://github.com/Haoroux/generatif-art)  
--✅Ascii cam/convertor  
--❌Productivity timer  
--❌[V2.0 Emubot](https://github.com/Haoroux/EmuBot)  
--❌[Finish rpl  ](https://github.com/Haoroux/rpl)  
--❌Github current activity API  
 
 ## 📊 Github Stats:  
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Haoroux&hide_title=true&show_icons=true&include_all_commits=true&theme=tokyonight)](https://github-stats-extended.vercel.app/api?username=Haoroux&hide_title=true&show_icons=true&include_all_commits=true&theme=tokyonight)
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=Haoroux&show_icons=true&theme=one_dark_pro)  
-The rest is just below  
-⬇️ ⬇️ ⬇️ ⬇️
+##  📫 Contact
+[Email](mailto:rafaeldimitrov@hotmail.com) · Discord: Haoroux
