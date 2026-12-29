@@ -5,6 +5,7 @@
 - 🖥 Coding on  
 [![Platform](https://skillicons.dev/icons?i=mint,windows,raspberrypi)](https://skillicons.dev)  
 ## ⭐ Favorites Projects  
+- **[Evolutionary Rockets](https://github.com/Haoroux/Rockets-Darwin)**: Rockets finding their path with evolutionary computing. `Python`  
 - **[Ascii Convertor](https://github.com/Haoroux/AsciiConvertor)**: Takes an image/your cam and convert it in Ascii art🎨. `Python`
 ## ⚙️ **Currently working on**  
 - Cleaning my previous codes  
